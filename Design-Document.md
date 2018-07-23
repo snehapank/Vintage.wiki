@@ -19,8 +19,8 @@ Users will notified of exclusive experiences based on their unique taste. They c
 [What controllers will we need? What will they do?]
 ​
 ## Other
-PersistenceLayer: Firebase
-ImageLayer: Download and cache url images using Kingfisher
+* PersistenceLayer: Firebase
+* ImageLayer: Download and cache url images using Kingfisher
 ​
 
 # Weekly Milestone
