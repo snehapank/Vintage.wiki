@@ -1,4 +1,4 @@
-# My App Name
+# Vintage
 Vintage is the modern way of discovering extraordinary wine experiences that are curated for the connoisseurs.
 ​
 ## Audience
