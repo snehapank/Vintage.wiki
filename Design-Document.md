@@ -20,21 +20,23 @@ Users will notified of exclusive experiences based on their unique taste. They c
 ​
 ## Other
 * PersistenceLayer: Firebase
-* ImageLayer: Download and cache url images using Kingfisher
+
 ​
 
 # Weekly Milestone
 ## Week 4 - Usable Build
+- Devise user flow and build paper prototype
 - Set up storyboard
+- Implement authentication (Facebook, Google) using Firebase
 - Layout Feed
 - Implement Wine model
 - Implement FeedViewController
 - Implement VintageViewController
-- Implement CalendarViewController
-- Implement BucketListViewController
+
 ​
 ## Week 5 - Finish Features
-- Implement authentication (Facebook, Google) using Firebase
+- Implement CalendarViewController
+- Implement BucketListViewController
 - Implement adding experiences to BucketList from FeedViewController
 - User testing and feedback
 ​
